@@ -1083,3 +1083,6 @@ html.sheet-open .page { border-radius: 14px; overflow: clip; will-change: transf
 /* Convert to QR tile: a phone-width window aimed at the QR code */
 [data-sheet="convertqr"] .shot { width: min(100%, 440px); }
 [data-sheet="convertqr"] .shot img { object-position: 50% 66%; }
+
+/* Long email address on the contact button: smaller on phones so it fits */
+@media (max-width: 480px) { .contact-actions .btn-large { font-size: 1rem; padding-inline: 18px; max-width: 100%; } }
